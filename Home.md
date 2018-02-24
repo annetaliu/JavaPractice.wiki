@@ -1,13 +1,13 @@
 ## Java 
-### Java Basic types
+1. Java Basic types
 
 ## Basic Concept
-### IO [[ref]](http://pengjiaheng.iteye.com/category/86293)
+1. IO [[ref]](http://pengjiaheng.iteye.com/category/86293)
 
 ## Network
-### Linux Network config
-### docker network config
+1. Linux Network config
+2. docker network config
 
 
 ## Topics
-### Password Security
+1. Password Security
