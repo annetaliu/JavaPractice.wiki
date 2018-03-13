@@ -1,16 +1,16 @@
-## Java 
-1. Java Basic types
-2. Java Collection
+## 1 Java 
+1.01 Java Basic types
+1.02 Java Collection
 
-## Basic Concept
-1. IO [[ref]](http://pengjiaheng.iteye.com/category/86293)
+## 2 Basic Concept
+2.01 IO [[ref]](http://pengjiaheng.iteye.com/category/86293)
 
-## Network
-1. Linux Network config
-2. docker network config
+## 3 Network
+3.01 Linux Network config
+3.01 docker network config
 
 
-## Topics
-1. Password Security
-1.1 encryption password in java8: https://stackoverflow.com/questions/46153425/aes-gcm-nopadding-aeadbadtagexception 
+## 4 Topics
+4.01 Password Security
+- 4.01.1 Password encryption in jdk8
 
