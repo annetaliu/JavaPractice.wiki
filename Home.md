@@ -12,3 +12,5 @@
 
 ## Topics
 1. Password Security
+1.1 encryption password in java8: https://stackoverflow.com/questions/46153425/aes-gcm-nopadding-aeadbadtagexception 
+
